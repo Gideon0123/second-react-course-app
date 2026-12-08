@@ -28,18 +28,14 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
-  display: flex;
-  /* justify-content: center; */
-  justify-content: space-between;
-  align-items: center;
 }
 
 .navbar-container {
   max-width: 1200px;
-  /* margin: 0 auto; */
-  padding: 0 2rem; 
-  /* display: flex;
-  /* justify-content: space-between; */
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
@@ -89,7 +85,6 @@ body {
 .navbar-auth-links {
   display: flex;
   gap: 0.5rem;
-  padding: 0 2rem; 
 }
 
 .page {
