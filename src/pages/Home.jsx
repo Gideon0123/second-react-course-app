@@ -3,8 +3,9 @@
 export default function Home() {
 
   return (
-    <div>
-      <h1>Home Page</h1>
+    <div className="page">
+      <div className="home-hero"></div>
+      <div className="container"></div>
     </div>
   )
 }
